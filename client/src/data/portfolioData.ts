@@ -19,10 +19,12 @@ export const PORTFOLIO_PROFILE = {
   tagline:
     'Building reliable, type-safe full-stack web applications with React, TypeScript, Node.js, Express.js, and MongoDB.',
   githubUrl: 'https://github.com/zeaman765-design',
+  email: 'zeaman765@gmail.com',
+  location: 'Adama, Ethiopia',
   // Configurable optional external links (set URLs when ready)
   linkedinUrl: '',
-  contactEmailPlaceholder: '[your-email@example.com]',
-  locationPlaceholder: '[Your City, Country]',
+  contactEmailPlaceholder: 'zeaman765@gmail.com',
+  locationPlaceholder: 'Adama, Ethiopia',
   linkedinPlaceholder: '[Add LinkedIn URL]',
   aboutParagraphs: [
     'I am Amanuel Abebaw Mengistu, a 3rd year Computer Science student developing professionally as a Full-Stack Web Developer with a focus on the MERN stack and TypeScript.',

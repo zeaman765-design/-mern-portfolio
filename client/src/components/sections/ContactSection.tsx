@@ -161,8 +161,7 @@ export function ContactSection() {
                   Contact Information
                 </h3>
                 <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-                  Connect directly on GitHub or replace the placeholders below with your preferred
-                  public contact details.
+                  Connect directly via email or GitHub, or send a message using the contact form.
                 </p>
               </div>
 
@@ -186,30 +185,33 @@ export function ContactSection() {
                   </div>
                 </a>
 
-                <div className="flex items-start gap-3 rounded-xl border border-dashed border-slate-300/90 bg-white/50 p-3.5 dark:border-slate-700/80 dark:bg-slate-950/40">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-200/70 text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+                <a
+                  href={`mailto:${PORTFOLIO_PROFILE.email}`}
+                  className="flex items-start gap-3 rounded-xl border border-slate-200/70 bg-white/70 p-3.5 transition-colors hover:border-indigo-500/50 dark:border-slate-800/80 dark:bg-slate-950/60 dark:hover:border-indigo-400/50"
+                >
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
                     <Mail className="h-4.5 w-4.5" aria-hidden="true" />
                   </span>
                   <div className="min-w-0">
                     <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      Email (Editable Placeholder)
+                      Email
                     </p>
-                    <p className="truncate text-sm text-slate-600 dark:text-slate-300">
-                      {PORTFOLIO_PROFILE.contactEmailPlaceholder}
+                    <p className="truncate text-sm font-medium text-slate-900 dark:text-slate-100">
+                      {PORTFOLIO_PROFILE.email}
                     </p>
                   </div>
-                </div>
+                </a>
 
-                <div className="flex items-start gap-3 rounded-xl border border-dashed border-slate-300/90 bg-white/50 p-3.5 dark:border-slate-700/80 dark:bg-slate-950/40">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-200/70 text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+                <div className="flex items-start gap-3 rounded-xl border border-slate-200/70 bg-white/70 p-3.5 dark:border-slate-800/80 dark:bg-slate-950/60">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
                     <MapPin className="h-4.5 w-4.5" aria-hidden="true" />
                   </span>
                   <div className="min-w-0">
                     <p className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      Location (Editable Placeholder)
+                      Location
                     </p>
-                    <p className="truncate text-sm text-slate-600 dark:text-slate-300">
-                      {PORTFOLIO_PROFILE.locationPlaceholder}
+                    <p className="truncate text-sm font-medium text-slate-900 dark:text-slate-100">
+                      {PORTFOLIO_PROFILE.location}
                     </p>
                   </div>
                 </div>
