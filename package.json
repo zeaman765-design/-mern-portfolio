@@ -1,0 +1,22 @@
+{
+  "name": "mern-portfolio",
+  "version": "1.0.0",
+  "description": "Full-stack MERN + TypeScript personal portfolio for Amanuel Abebaw Mengistu",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "npm run build:server && npm run build:client",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "author": "Amanuel Abebaw Mengistu",
+  "license": "MIT"
+}
+
